@@ -111,12 +111,6 @@
 
 <img src="https://streak-stats.demolab.com/?user=dgjinsu&theme=tokyonight&hide_border=true" width="60%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dgjinsu/dgjinsu/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dgjinsu/dgjinsu/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/dgjinsu/dgjinsu/output/github-snake.svg" />
-</picture>
-
 </div>
 
 <br/>
