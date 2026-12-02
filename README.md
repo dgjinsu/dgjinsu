@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Kim%20Jinsu&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Backend%20Developer&descSize=20&descAlignY=55&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Spring+Cloud+MSA+Backend;On-premise+CI%2FCD+%26+High+Availability;Observability+%26+Monitoring;AI+Workflow+Automation" alt="Typing SVG" />
-
-<br/>
-
 <a href="https://dgjinsu.tistory.com/"><img src="https://img.shields.io/badge/Blog-dgjinsu.tistory.com-EB531F?style=flat-square&logo=tistory&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=dgjinsu&label=Profile%20views&color=7aa2f7&style=flat-square" />
 
